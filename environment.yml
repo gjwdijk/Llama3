@@ -1,0 +1,15 @@
+name: tensorflow_ARM
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - genson
+  - openai
+  - pyarrow
+  - fastparquet
+  - transformers
+  - jsonpath-ng
+  - jupyter
+  - sentence-transformers
+prefix: /Users/gjwdijk/miniforge3/envs/tensorflow_ARM
